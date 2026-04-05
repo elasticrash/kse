@@ -3,6 +3,7 @@
 Music thing modular computer Karplus Strong Everything. This plugin/filter was designed with Neutral labs Scrooge in mind This project has the 2 versions of the code that I demonstrated on my videos.  
 
 https://www.youtube.com/watch?v=3dcufm8HY-0
+
 https://www.youtube.com/watch?v=midf2L9V5rg
 
 ## Prerequisites to build from source
