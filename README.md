@@ -1,18 +1,16 @@
-# KSE
+# Karplus Strong Everything
 
-Music thing modular computer Karplus Strong Everything. This project has the 2 versions of the code that I demonstrated on my videos.  
+Music thing modular computer Karplus Strong Everything. This plugin/filter was designed with Neutral labs Scrooge in mind This project has the 2 versions of the code that I demonstrated on my videos.  
+
+https://www.youtube.com/watch?v=3dcufm8HY-0
+https://www.youtube.com/watch?v=midf2L9V5rg
 
 ## Prerequisites to build from source
 
 - `cmake`
 - `make`
 - ARM GCC toolchain 
-- pico-sdk cloned at `../pico-sdk` 
-
-```sh
-git clone https://github.com/raspberrypi/pico-sdk ../pico-sdk
-cd ../pico-sdk && git submodule update --init
-```
+- pico-sdk cloned at `../../pico-sdk` 
 
 ## Build
 
