@@ -1,7 +1,7 @@
 #include "ComputerCard.h"
 
 // Karplus-Strong like resonator
-// Input1    : Excitation source, it needs to be noise-like 
+// Input1    : excitation source, it needs to be noise-like 
 // Main knob : pitch
 // X knob    : decay / damping
 // Y knob    : wet/dry mix 

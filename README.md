@@ -1,10 +1,16 @@
 # Karplus Strong Everything
 
-Music thing modular computer Karplus Strong Everything. This plugin/filter was designed with Neutral labs Scrooge in mind This project has the 2 versions of the code that I demonstrated on my videos.  
+Music thing modular computer Karplus Strong Everything.
 
-https://www.youtube.com/watch?v=3dcufm8HY-0
+This project has the 3 different algorithms
+* kse_1_0: more plucky
+* kse_1_2: less plucky more noise
+* bow: drone to bowed instrument
 
-https://www.youtube.com/watch?v=midf2L9V5rg
+They are under the same project as they are quite similar.
+
+kse is more traditional inspired Karplus-strong
+bow is less traditional
 
 ## Prerequisites to build from source
 
@@ -24,6 +30,11 @@ cd kse_1_0
 
 ```sh
 cd kse_1_2
+./build.sh
+```
+
+```sh
+cd bow
 ./build.sh
 ```
 
