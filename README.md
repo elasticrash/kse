@@ -3,9 +3,9 @@
 Music thing modular computer Karplus Strong Everything.
 
 This project has the 3 different algorithms
-* kse_1_0: more plucky
-* kse_1_2: less plucky more noise
-* bow: drone to bowed instrument
+* kse_1_0: more plucky (https://www.youtube.com/watch?v=3dcufm8HY-0)
+* kse_1_2: less plucky more noise (https://www.youtube.com/watch?v=midf2L9V5rg)
+* bow: drone to bowed instrument (https://www.youtube.com/watch?v=y3ctTAjSaGU&t)
 
 They are under the same project as they are quite similar.
 
